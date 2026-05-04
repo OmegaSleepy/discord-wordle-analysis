@@ -1,0 +1,11 @@
+{
+  "start_top_left_x": 280,
+  "start_top_left_y": 100,
+  "square_pixel_size": 23,
+  "gap_between_squares": 1,
+  "player_x_offset": 0,
+  "player_pfp_x": -96,
+  "player_pfp_y": 60,
+  "player_pfp_radius": 58,
+  "debug_image_file": "debug_1p.png"
+}
